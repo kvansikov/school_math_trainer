@@ -1,0 +1,27 @@
+{
+  "id": "fractions_add_sub",
+  "title": "Дроби: сложение и вычитание",
+  "gradeRange": "6-7",
+  "tasks": [
+    {
+      "id": "f-001",
+      "question": "Вычислите: 1/2 + 1/3",
+      "answerType": "fraction",
+      "answer": "5/6",
+      "acceptedAnswers": ["0.8333333333"]
+    },
+    {
+      "id": "f-002",
+      "question": "Вычислите: 7/8 - 1/4",
+      "answerType": "fraction",
+      "answer": "5/8"
+    },
+    {
+      "id": "f-003",
+      "question": "Вычислите: 3/5 + 1/10",
+      "answerType": "fraction",
+      "answer": "7/10",
+      "acceptedAnswers": ["0.7"]
+    }
+  ]
+}

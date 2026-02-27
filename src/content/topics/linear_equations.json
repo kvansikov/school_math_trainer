@@ -1,0 +1,26 @@
+{
+  "id": "linear_equations",
+  "title": "Линейные уравнения",
+  "gradeRange": "7-8",
+  "tasks": [
+    {
+      "id": "l-001",
+      "question": "Решите: 3x - 9 = 0. Введите x",
+      "answerType": "number",
+      "answer": "3"
+    },
+    {
+      "id": "l-002",
+      "question": "Решите: 2x + 5 = 13. Введите x",
+      "answerType": "number",
+      "answer": "4"
+    },
+    {
+      "id": "l-003",
+      "question": "Как называется равенство с неизвестным?",
+      "answerType": "text",
+      "answer": "уравнение",
+      "acceptedAnswers": ["Equation", "уравнением"]
+    }
+  ]
+}
