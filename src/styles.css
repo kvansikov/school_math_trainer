@@ -1,0 +1,90 @@
+:root {
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #222;
+}
+
+#app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.topics-list {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.topic-card {
+  display: grid;
+  gap: 4px;
+  text-align: left;
+  padding: 12px;
+  border: 1px solid #d2d8e3;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+button {
+  width: fit-content;
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1px solid #98a3b8;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.controls,
+.post-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+.answer-input {
+  width: 220px;
+  padding: 8px;
+}
+
+.question {
+  font-size: 1.2rem;
+  margin-top: 18px;
+}
+
+.stats {
+  font-weight: 700;
+}
+
+.feedback {
+  min-height: 22px;
+  font-size: 1.1rem;
+}
+
+.log-section {
+  margin-top: 24px;
+}
+
+.log-output {
+  white-space: pre-wrap;
+  background: #0d1117;
+  color: #d6e2f0;
+  padding: 10px;
+  border-radius: 6px;
+  max-height: 300px;
+  overflow: auto;
+}
+
+.answer-preview {
+  width: 100%;
+  font-weight: 700;
+}
